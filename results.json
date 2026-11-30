@@ -1,0 +1,113 @@
+{
+  "runId": "fanout-20261129-eefe4f0c",
+  "startedUtc": "2026-11-29T21:20:24.596Z",
+  "completedUtc": "2026-11-29T21:25:25.615Z",
+  "unit": "seconds",
+  "snapshotId": "0a60332b-8962-4b3c-8795-8f0cd1a6a0a2",
+  "snapshotSizeInMB": 604,
+  "cohorts": [
+    {
+      "size": 20,
+      "attempted": 20,
+      "succeeded": 20,
+      "failed": 0,
+      "batchSeconds": 23.9437871,
+      "dispatchSpanSeconds": 0.3242112999999999,
+      "create": {
+        "samples": 20,
+        "averageSeconds": 6.441307985,
+        "p99Seconds": 14.8849115,
+        "p999Seconds": 14.8849115,
+        "minimumSeconds": 3.6525188999999996,
+        "maximumSeconds": 14.8849115
+      },
+      "gatewayReady": {
+        "samples": 20,
+        "averageSeconds": 15.336475949999999,
+        "p99Seconds": 23.8698386,
+        "p999Seconds": 23.8698386,
+        "minimumSeconds": 10.7500953,
+        "maximumSeconds": 23.8698386
+      },
+      "cleanupComplete": true
+    },
+    {
+      "size": 50,
+      "attempted": 50,
+      "succeeded": 50,
+      "failed": 0,
+      "batchSeconds": 39.5946522,
+      "dispatchSpanSeconds": 1.2267129999999962,
+      "create": {
+        "samples": 50,
+        "averageSeconds": 11.565421333999998,
+        "p99Seconds": 22.7943157,
+        "p999Seconds": 22.7943157,
+        "minimumSeconds": 5.654110799999995,
+        "maximumSeconds": 22.7943157
+      },
+      "gatewayReady": {
+        "samples": 50,
+        "averageSeconds": 32.03752139800001,
+        "p99Seconds": 39.320719,
+        "p999Seconds": 39.320719,
+        "minimumSeconds": 21.875426599999997,
+        "maximumSeconds": 39.320719
+      },
+      "cleanupComplete": true
+    },
+    {
+      "size": 100,
+      "attempted": 100,
+      "succeeded": 99,
+      "failed": 1,
+      "batchSeconds": 72.44774980000001,
+      "dispatchSpanSeconds": 4.255321400000001,
+      "create": {
+        "samples": 99,
+        "averageSeconds": 22.44320402626262,
+        "p99Seconds": 49.011514,
+        "p999Seconds": 49.011514,
+        "minimumSeconds": 10.0992866,
+        "maximumSeconds": 49.011514
+      },
+      "gatewayReady": {
+        "samples": 99,
+        "averageSeconds": 58.687731468686906,
+        "p99Seconds": 70.5005864,
+        "p999Seconds": 70.5005864,
+        "minimumSeconds": 37.4087481,
+        "maximumSeconds": 70.5005864
+      },
+      "cleanupComplete": true
+    }
+  ],
+  "attempts": 170,
+  "successes": 169,
+  "failures": [
+    {
+      "cohortSize": 100,
+      "index": 24,
+      "phase": "create",
+      "failureSeconds": 22.588951500000004,
+      "error": "CLI exit 1: Error: Not authenticated.\n\nTo authenticate, use one of:\n  aca auth login                     # interactive (requires az CLI)\n  aca auth login --use-device-code   # device code flow\n  Set AZURE_CLIENT_ID, AZURE_CLIENT_SECRET, AZURE_TENANT_ID\n  Deploy with managed identity (--managed-identity)\n"
+    }
+  ],
+  "workspaceValidatedSuccessfulInstances": 169,
+  "workspaceMarkerPath": "/home/node/.openclaw/workspace/snapshot-validation-20261129.txt",
+  "workspaceMarkerValue": "snapshot-validation-20261129",
+  "percentileMethod": "Nearest rank: sorted successful samples[ceil(p*n)-1]. Failures are reported separately.",
+  "timingScope": "Client monotonic seconds. createSeconds: CLI create launch through synchronous completion. readySeconds: same start through sandbox get and guest readiness/marker command return. Includes CLI/authentication, polling, network and exec overhead; excludes cleanup. Source remains stopped.",
+  "allBenchmarkInstancesDeleted": true,
+  "preexistingInstancesPreserved": true,
+  "aksFanout": {
+    "status": "unsupported",
+    "requestedSizes": [20, 50, 100],
+    "documentation": "https://learn.microsoft.com/azure/aks/pod-snapshot-cluster-extension#limitations"
+  },
+  "singleTests": [
+    {"platform":"AKS","type":"same-node","snapshot":"ps-3bc4517a2da6814e","snapshotSeconds":64.815,"restoreSeconds":87.467,"snapshotBytes":4398620356},
+    {"platform":"AKS","type":"cross-node","snapshot":"ps-39f667f8869ca179","snapshotSeconds":71.96,"restoreSeconds":72.428,"snapshotBytes":4332715868},
+    {"platform":"ACA","type":"new-sandbox","snapshot":"0a60332b-8962-4b3c-8795-8f0cd1a6a0a2","snapshotSeconds":14.393,"restoreSeconds":6.938,"snapshotSizeInMB":604}
+  ]
+}

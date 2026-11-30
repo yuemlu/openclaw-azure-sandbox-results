@@ -1,0 +1,154 @@
+{
+  "subscriptionId": "38e8f546-bd96-4cb6-8b34-2444bdb5eda3",
+  "inventoryObservedUtc": "2026-11-30T04:52:35.868Z",
+  "armResources": [
+    {
+      "name": "aks-katapoolv2-28787209-vmss",
+      "type": "Microsoft.Compute/virtualMachineScaleSets",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.Compute/virtualMachineScaleSets/aks-katapoolv2-28787209-vmss",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.Compute/virtualMachineScaleSets/aks-katapoolv2-28787209-vmss/overview"
+    },
+    {
+      "name": "aks-systempool-41836246-vmss",
+      "type": "Microsoft.Compute/virtualMachineScaleSets",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.Compute/virtualMachineScaleSets/aks-systempool-41836246-vmss",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.Compute/virtualMachineScaleSets/aks-systempool-41836246-vmss/overview"
+    },
+    {
+      "name": "aks-openclaw-sandbox-agentpool",
+      "type": "Microsoft.ManagedIdentity/userAssignedIdentities",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.ManagedIdentity/userAssignedIdentities/aks-openclaw-sandbox-agentpool",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.ManagedIdentity/userAssignedIdentities/aks-openclaw-sandbox-agentpool/overview"
+    },
+    {
+      "name": "ext-2c26b4151b0060abd40059868bf6e436-aks-openclaw-sandbox",
+      "type": "Microsoft.ManagedIdentity/userAssignedIdentities",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.ManagedIdentity/userAssignedIdentities/ext-2c26b4151b0060abd40059868bf6e436-aks-openclaw-sandbox",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.ManagedIdentity/userAssignedIdentities/ext-2c26b4151b0060abd40059868bf6e436-aks-openclaw-sandbox/overview"
+    },
+    {
+      "name": "ext-8321985dc7b23fe36e54cdb33964e842-aks-openclaw-sandbox",
+      "type": "Microsoft.ManagedIdentity/userAssignedIdentities",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.ManagedIdentity/userAssignedIdentities/ext-8321985dc7b23fe36e54cdb33964e842-aks-openclaw-sandbox",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.ManagedIdentity/userAssignedIdentities/ext-8321985dc7b23fe36e54cdb33964e842-aks-openclaw-sandbox/overview"
+    },
+    {
+      "name": "ext-eb8636e0d10ce780624c8787170fc1d2-aks-openclaw-sandbox",
+      "type": "Microsoft.ManagedIdentity/userAssignedIdentities",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.ManagedIdentity/userAssignedIdentities/ext-eb8636e0d10ce780624c8787170fc1d2-aks-openclaw-sandbox",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.ManagedIdentity/userAssignedIdentities/ext-eb8636e0d10ce780624c8787170fc1d2-aks-openclaw-sandbox/overview"
+    },
+    {
+      "name": "kubernetes",
+      "type": "Microsoft.Network/loadBalancers",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.Network/loadBalancers/kubernetes",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.Network/loadBalancers/kubernetes/overview"
+    },
+    {
+      "name": "aks-agentpool-17854225-nsg",
+      "type": "Microsoft.Network/networkSecurityGroups",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.Network/networkSecurityGroups/aks-agentpool-17854225-nsg",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.Network/networkSecurityGroups/aks-agentpool-17854225-nsg/overview"
+    },
+    {
+      "name": "31e8376f-f671-4a15-8956-d57fd98aeae2",
+      "type": "Microsoft.Network/publicIPAddresses",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.Network/publicIPAddresses/31e8376f-f671-4a15-8956-d57fd98aeae2",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.Network/publicIPAddresses/31e8376f-f671-4a15-8956-d57fd98aeae2/overview"
+    },
+    {
+      "name": "aks-vnet-17854225",
+      "type": "Microsoft.Network/virtualNetworks",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.Network/virtualNetworks/aks-vnet-17854225",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/MC_rg-openclaw-sandboxes-20261128_aks-openclaw-sandbox_centralus/providers/Microsoft.Network/virtualNetworks/aks-vnet-17854225/overview"
+    },
+    {
+      "name": "aks-openclaw-sandbox",
+      "type": "Microsoft.ContainerService/managedClusters",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/rg-openclaw-sandboxes-20261128/providers/Microsoft.ContainerService/managedClusters/aks-openclaw-sandbox",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/rg-openclaw-sandboxes-20261128/providers/Microsoft.ContainerService/managedClusters/aks-openclaw-sandbox/overview"
+    },
+    {
+      "name": "katapoolv2",
+      "type": "Microsoft.ContainerService/managedClusters/agentPools",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourcegroups/rg-openclaw-sandboxes-20261128/providers/Microsoft.ContainerService/managedClusters/aks-openclaw-sandbox/agentPools/katapoolv2",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourcegroups/rg-openclaw-sandboxes-20261128/providers/Microsoft.ContainerService/managedClusters/aks-openclaw-sandbox/agentPools/katapoolv2/overview"
+    },
+    {
+      "name": "systempool",
+      "type": "Microsoft.ContainerService/managedClusters/agentPools",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourcegroups/rg-openclaw-sandboxes-20261128/providers/Microsoft.ContainerService/managedClusters/aks-openclaw-sandbox/agentPools/systempool",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourcegroups/rg-openclaw-sandboxes-20261128/providers/Microsoft.ContainerService/managedClusters/aks-openclaw-sandbox/agentPools/systempool/overview"
+    },
+    {
+      "name": "agent-sandbox",
+      "type": "Microsoft.KubernetesConfiguration/extensions",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/rg-openclaw-sandboxes-20261128/providers/Microsoft.ContainerService/managedClusters/aks-openclaw-sandbox/providers/Microsoft.KubernetesConfiguration/extensions/agent-sandbox",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/rg-openclaw-sandboxes-20261128/providers/Microsoft.ContainerService/managedClusters/aks-openclaw-sandbox/providers/Microsoft.KubernetesConfiguration/extensions/agent-sandbox/overview"
+    },
+    {
+      "name": "azuresecuritylinuxagent",
+      "type": "Microsoft.KubernetesConfiguration/extensions",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/rg-openclaw-sandboxes-20261128/providers/Microsoft.ContainerService/managedClusters/aks-openclaw-sandbox/providers/Microsoft.KubernetesConfiguration/extensions/azuresecuritylinuxagent",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/rg-openclaw-sandboxes-20261128/providers/Microsoft.ContainerService/managedClusters/aks-openclaw-sandbox/providers/Microsoft.KubernetesConfiguration/extensions/azuresecuritylinuxagent/overview"
+    },
+    {
+      "name": "pod-snapshot",
+      "type": "Microsoft.KubernetesConfiguration/extensions",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/rg-openclaw-sandboxes-20261128/providers/Microsoft.ContainerService/managedClusters/aks-openclaw-sandbox/providers/Microsoft.KubernetesConfiguration/extensions/pod-snapshot",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/rg-openclaw-sandboxes-20261128/providers/Microsoft.ContainerService/managedClusters/aks-openclaw-sandbox/providers/Microsoft.KubernetesConfiguration/extensions/pod-snapshot/overview"
+    },
+    {
+      "name": "openclaw-snapshot-broker",
+      "type": "Microsoft.ManagedIdentity/userAssignedIdentities",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/rg-openclaw-sandboxes-20261128/providers/Microsoft.ManagedIdentity/userAssignedIdentities/openclaw-snapshot-broker",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/rg-openclaw-sandboxes-20261128/providers/Microsoft.ManagedIdentity/userAssignedIdentities/openclaw-snapshot-broker/overview"
+    },
+    {
+      "name": "oclawsnap38e8f5461129",
+      "type": "Microsoft.Storage/storageAccounts",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/rg-openclaw-sandboxes-20261128/providers/Microsoft.Storage/storageAccounts/oclawsnap38e8f5461129",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/rg-openclaw-sandboxes-20261128/providers/Microsoft.Storage/storageAccounts/oclawsnap38e8f5461129/overview"
+    },
+    {
+      "name": "sandbox-group-fa3a",
+      "type": "Microsoft.App/sandboxGroups",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/yuemlu-aca-sandbox/providers/Microsoft.App/sandboxGroups/sandbox-group-fa3a",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/yuemlu-aca-sandbox/providers/Microsoft.App/sandboxGroups/sandbox-group-fa3a/overview"
+    },
+    {
+      "name": "sandbox-group-fa3a-connectors",
+      "type": "Microsoft.Web/connectorGateways",
+      "resourceId": "/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/yuemlu-aca-sandbox/providers/Microsoft.Web/connectorGateways/sandbox-group-fa3a-connectors",
+      "portalUri": "https://portal.azure.com/#resource/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/yuemlu-aca-sandbox/providers/Microsoft.Web/connectorGateways/sandbox-group-fa3a-connectors/overview"
+    }
+  ],
+  "aksBlobSnapshots": [
+    {"snapshot":"ps-3bc4517a2da6814e","bytes":4398620356,"uri":"https://oclawsnap38e8f5461129.blob.core.windows.net/pod-snapshots/openclaw/2976fbde-bf3b-4794-b5b6-5379dc1b5821/snapshot.psrext"},
+    {"snapshot":"ps-39f667f8869ca179","bytes":4332715868,"uri":"https://oclawsnap38e8f5461129.blob.core.windows.net/pod-snapshots/openclaw/2b047b97-7f9d-4a5d-8dc4-103ec2ddde0a/snapshot.psrext"}
+  ],
+  "kubernetesResources": {
+    "originalSandbox": "https://aks-opencl-rg-openclaw-sand-38e8f5-ox6okz2o.hcp.centralus.azmk8s.io/apis/agents.x-k8s.io/v1beta1/namespaces/openclaw/sandboxes/openclaw",
+    "crossNodeSandbox": "https://aks-opencl-rg-openclaw-sand-38e8f5-ox6okz2o.hcp.centralus.azmk8s.io/apis/agents.x-k8s.io/v1beta1/namespaces/openclaw/sandboxes/openclaw-crossnode",
+    "originalSnapshot": "https://aks-opencl-rg-openclaw-sand-38e8f5-ox6okz2o.hcp.centralus.azmk8s.io/apis/podsnapshot.aks.azure.com/v1alpha1/namespaces/openclaw/podsnapshots/ps-3bc4517a2da6814e",
+    "crossNodeSnapshot": "https://aks-opencl-rg-openclaw-sand-38e8f5-ox6okz2o.hcp.centralus.azmk8s.io/apis/podsnapshot.aks.azure.com/v1alpha1/namespaces/openclaw/podsnapshots/ps-39f667f8869ca179",
+    "policy": "https://aks-opencl-rg-openclaw-sand-38e8f5-ox6okz2o.hcp.centralus.azmk8s.io/apis/podsnapshot.aks.azure.com/v1alpha1/namespaces/openclaw/podsnapshotpolicies/openclaw-manual-snapshot",
+    "storageConfig": "https://aks-opencl-rg-openclaw-sand-38e8f5-ox6okz2o.hcp.centralus.azmk8s.io/apis/podsnapshot.aks.azure.com/v1alpha1/podsnapshotstorageconfigs/openclaw-snapshot-storage"
+  },
+  "acaResources": {
+    "portal": "https://sandboxes.azure.com/sandbox-groups",
+    "snapshotUri": "https://management.swedencentral.azuredevcompute.io/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/yuemlu-aca-sandbox/sandboxGroups/sandbox-group-fa3a/snapshots/0a60332b-8962-4b3c-8795-8f0cd1a6a0a2?api-version=2026-02-01-preview",
+    "snapshotSizeInMB": 604,
+    "diskImageUri": "https://management.swedencentral.azuredevcompute.io/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/yuemlu-aca-sandbox/sandboxGroups/sandbox-group-fa3a/diskimages/9fd19c8b-9643-43c8-a2a4-a9a1b3fa3f60?api-version=2026-02-01-preview",
+    "sourceSandboxUri": "https://management.swedencentral.azuredevcompute.io/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/yuemlu-aca-sandbox/sandboxGroups/sandbox-group-fa3a/sandboxes/e2844067-e53d-4329-861f-2aa48c483e5f?api-version=2026-02-01-preview",
+    "restoredSandboxUri": "https://management.swedencentral.azuredevcompute.io/subscriptions/38e8f546-bd96-4cb6-8b34-2444bdb5eda3/resourceGroups/yuemlu-aca-sandbox/sandboxGroups/sandbox-group-fa3a/sandboxes/c26055e4-b7b6-4f74-a010-41abf8ac8659?api-version=2026-02-01-preview",
+    "backingBlobUri": null,
+    "storage": "Service-managed; no customer-accessible backing Blob URI"
+  },
+  "accessNotes": [
+    "URIs require appropriate Azure authentication and RBAC. No SAS or access token is included.",
+    "Blob properties require data-plane permission; management access alone is insufficient.",
+    "Benchmark ACA copies were deleted; per-operation IDs in the CSV are historical, not retained resources.",
+    "No snapshot binary, memory dump, gateway token, kubeconfig, or credentials are published."
+  ]
+}
